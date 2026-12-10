@@ -16,3 +16,6 @@ _common/
 # State files
 _control/debug
 _control/release
+
+# local environment
+resources/env.inc.php
